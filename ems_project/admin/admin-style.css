@@ -1,0 +1,263 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+
+body{
+background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+min-height:100vh;
+color:white;
+}
+
+/* Sidebar */
+
+.sidebar{
+position:fixed;
+left:0;
+top:0;
+width:230px;
+height:100%;
+background:#111;
+padding-top:30px;
+}
+
+.sidebar h2{
+text-align:center;
+margin-bottom:30px;
+color:#00ffd5;
+}
+
+.sidebar a{
+display:block;
+padding:15px;
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.sidebar a:hover{
+background:#00ffd5;
+color:black;
+}
+
+/* Main Content */
+
+.main{
+margin-left:230px;
+padding:30px;
+}
+
+/* Cards */
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:12px;
+text-align:center;
+backdrop-filter:blur(6px);
+box-shadow:0 0 15px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+font-size:28px;
+font-weight:bold;
+color:#00ffd5;
+}
+
+/* Tables */
+
+table{
+width:100%;
+margin-top:20px;
+border-collapse:collapse;
+background:rgba(255,255,255,0.05);
+border-radius:10px;
+overflow:hidden;
+}
+
+table th{
+background:#00ffd5;
+color:black;
+padding:12px;
+}
+
+table td{
+padding:12px;
+text-align:center;
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+/* Buttons */
+
+.btn{
+padding:8px 15px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.btn-confirm{
+background:#28a745;
+color:white;
+}
+
+.btn-cancel{
+background:#dc3545;
+color:white;
+}
+
+.btn-edit{
+background:#ffc107;
+color:black;
+}
+
+/* Forms */
+
+form{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:10px;
+width:400px;
+margin:auto;
+box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+input,select,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#00ffd5;
+border:none;
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#00c3a5;
+}
+/* ADD EVENT PAGE DESIGN */
+
+.main h1{
+font-size:32px;
+margin-bottom:25px;
+color:#00ffd5;
+}
+
+/* Event Form Container */
+
+.event-form{
+max-width:600px;
+margin:auto;
+background:rgba(255,255,255,0.08);
+padding:35px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.6);
+animation:fadeIn 0.6s ease;
+}
+
+/* Labels */
+
+.event-form label{
+display:block;
+margin-top:15px;
+margin-bottom:5px;
+font-weight:500;
+color:#ddd;
+}
+
+/* Inputs */
+
+.event-form input,
+.event-form select,
+.event-form textarea{
+
+width:100%;
+padding:12px;
+border-radius:8px;
+border:none;
+outline:none;
+background:rgba(255,255,255,0.15);
+color:white;
+font-size:14px;
+transition:0.3s;
+}
+
+/* Input Focus */
+
+.event-form input:focus,
+.event-form select:focus,
+.event-form textarea:focus{
+
+background:rgba(255,255,255,0.25);
+box-shadow:0 0 8px #00ffd5;
+}
+
+/* Button */
+
+.event-form button{
+
+margin-top:20px;
+padding:12px;
+width:100%;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00ffd5,#00c3ff);
+color:black;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.event-form button:hover{
+
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
